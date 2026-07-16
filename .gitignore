@@ -1,1 +1,6 @@
-target  
+# Diretório de build do Cargo
+/target/
+
+# Lockfile (depende do tipo de projeto)
+# Manter em binários/aplicações, ignorar em bibliotecas
+# Cargo.lock
