@@ -28,7 +28,7 @@ fn fib(n: u32) -> u32 {
 
 // Explicado ifs e else ifs
 fn print_values() {
-    
+
     let x = 10;
     if x == 0 {
         println!("zero!");
@@ -43,6 +43,14 @@ fn print_values() {
 }
 
 
+fn print_while_loop() {
+    let mut x = 200;
+    while x >= 10 {
+        x = x / 2;
+        println!("X final: {x}");
+    }
+}
+
 fn main() {
 
     // println!("result: {}", interproduct(120, 10, 191));
@@ -54,5 +62,6 @@ fn main() {
     // takes_i8(y);
 
     print_values();
+    print_while_loop();
     println!("Fibonacci de 20: {}", fib(20));
 }
