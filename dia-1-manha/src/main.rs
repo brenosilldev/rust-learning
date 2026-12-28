@@ -21,7 +21,7 @@ fn fib(n: u32) -> u32 {
         n
     } else {
         // println!("Calculando fib({})", n);
-        // println!("fib({}) = {}", n, fib(n - 1) + fib(n - 2));
+        println!("fib({}) = {}", n, fib(n - 1) + fib(n - 2));
         fib(n - 1) + fib(n - 2)
     }
 } 
@@ -63,5 +63,5 @@ fn main() {
 
     print_values();
     print_while_loop();
-    println!("Fibonacci de 20: {}", fib(20));
+    println!("Fibonacci de 5: {}", fib(3));
 }

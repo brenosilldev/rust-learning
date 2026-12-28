@@ -1,0 +1,6 @@
+[package]
+name = "dia-1-tarde"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
